@@ -16,6 +16,8 @@ A beautiful, terminal-based RSS feed reader built with Go and [Bubble Tea](https
 
 ## 📸 Screenshot
 
+![Screenshot](assets/image.png)
+
 ```
 Sutra RSS Reader
 
