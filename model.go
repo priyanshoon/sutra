@@ -6,23 +6,23 @@ import (
 )
 
 type entryItem struct {
-	Title       string
-	Description string
-	Link        string
-	Published   string
-	FeedTitle   string
+	title       string
+	description string
+	link        string
+	published   string
+	feedtitle   string
 }
 
 func (e entryItem) Title() string {
-	return e.Title
+	return e.title
 }
 
 func (e entryItem) Description() string {
-	return e.Description
+	return e.description
 }
 
 func (e entryItem) FilterValue() string {
-	return e.Title + " " + e.Description
+	return e.title + " " + e.description
 }
 
 type model struct {

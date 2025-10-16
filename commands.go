@@ -39,11 +39,11 @@ func fetchFeedsCmd(urls []string) tea.Cmd {
 
 				link := it.Link
 				out = append(out, entryItem{
-					Title:       title,
-					Description: desc,
-					Link:        link,
-					Published:   pub,
-					FeedTitle:   feed.Title,
+					title:       title,
+					description: desc,
+					link:        link,
+					published:   pub,
+					feedtitle:   feed.Title,
 				})
 			}
 		}

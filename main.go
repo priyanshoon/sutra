@@ -7,9 +7,9 @@ import (
 )
 
 func main() {
-	m := NewModel()
-	p := tea.NewProgram(m)
+	m := initialModel()
+	p := tea.NewProgram(m, tea.WithAltScreen())
 	if _, err := p.Run(); err != nil {
-		log.Fatalf("unable to run tui: %v", err)
+		log.Fatal(err)
 	}
 }

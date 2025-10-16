@@ -17,7 +17,7 @@ func initialModel() model {
 	const defaultWidth = 60
 	l := list.New([]list.Item{}, list.NewDefaultDelegate(), defaultWidth, 20)
 	l.Title = "Sutra - press r to refresh * ENTER to open * q to quit"
-	l.AdditionalShortHelpKeys = func() []keyBinder { return nil } // keep default keys
+	// l.AdditionalShortHelpKeys = func() []keyBinder { return nil } // keep default keys
 	l.SetShowStatusBar(false)
 	l.SetFilteringEnabled(true)
 	l.SetShowHelp(true)
